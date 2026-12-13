@@ -1,0 +1,8 @@
+{
+  "shard": 0,
+  "scheme": "{kind}/{id%100:02d}/{id}.webp",
+  "count": 12852,
+  "films": 11580,
+  "series": 1272,
+  "generated": "2026-12-14"
+}
