@@ -3,10 +3,7 @@
   "packageId": "app.filmfinder.android",
   "versionCode": 71,
   "versionName": "2.4.1",
-  "sizeBytes": 100682751,
-  "sha256": "79ea46ecbf9ac870506d2e018ac2c54a7f77a1f7b1c9ec61bf4f3f39a11605d2",
-  "apkUrl": "https://github.com/totoshk2202-cell/naiti-film-posters-0/releases/download/v2.4.1/KinoWave-2.4.1-ARM64.apk",
-  "apkSize": 100682799,
-  "apkSha256": "8a605f5b5dbfab06ccb00518858307951d84a2416d6f87c7a592491e42dfe2c8",
-  "notes": "KinoWave 2.4.1:\n- Добавлено 142 недостающих постера каталога (WebP 280x420 на CDN kinowave-shelves): покрытие каталога выросло до 99,48% (38 750 из 38 953).\n- Автоматический фоллбэк загрузки новых постеров без лишних запросов для уже подключённых 38 608 обложек."
+  "sizeBytes": 100682799,
+  "sha256": "8a605f5b5dbfab06ccb00518858307951d84a2416d6f87c7a592491e42dfe2c8",
+  "apkUrl": "https://github.com/totoshk2202-cell/naiti-film-posters-0/releases/download/v2.4.1/KinoWave-2.4.1-ARM64.apk"
 }
