@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "packageId": "app.filmfinder.android",
-  "versionCode": 63,
-  "versionName": "2.2.1",
-  "sizeBytes": 100609682,
-  "sha256": "2d07f6aaaa65b6622952313967f4d4e50c154abe65ec8391cefa72a9b6dbd12a",
-  "apkUrl": "https://drive.usercontent.google.com/download?id=1lh9zBmJMxuvPpbqg61aDqcVGoY2bstEh&export=download&confirm=t"
+  "versionCode": 65,
+  "versionName": "2.2.3",
+  "sizeBytes": 100664671,
+  "sha256": "b72b58ee19239e3942a0f3ccb3f96b908ad12d4e362c97ef41eda0c3629b08fa",
+  "apkUrl": "https://github.com/totoshk2202-cell/naiti-film-posters-0/releases/download/v2.2.3/Naiti-Film-2.2.3-ARM64.apk"
 }
