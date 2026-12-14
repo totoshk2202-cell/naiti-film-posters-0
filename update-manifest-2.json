@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "packageId": "app.filmfinder.android",
-  "versionCode": 62,
-  "versionName": "2.2.0",
-  "sizeBytes": 100610635,
-  "sha256": "e9c3380cb7fc8b90dc2149daa2acc7742341b31b97a75eac1b3211f93a2e2540",
-  "apkUrl": "https://drive.usercontent.google.com/download?id=10071ipFDGPLIGt906Lxy0OWmEBLDChhZ&export=download&confirm=t"
+  "versionCode": 63,
+  "versionName": "2.2.1",
+  "sizeBytes": 100609682,
+  "sha256": "2d07f6aaaa65b6622952313967f4d4e50c154abe65ec8391cefa72a9b6dbd12a",
+  "apkUrl": "https://drive.usercontent.google.com/download?id=1lh9zBmJMxuvPpbqg61aDqcVGoY2bstEh&export=download&confirm=t"
 }
