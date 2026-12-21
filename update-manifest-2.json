@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "packageId": "app.filmfinder.android",
-  "versionCode": 89,
-  "versionName": "2.9.3",
-  "sizeBytes": 108538380,
-  "sha256": "bf5c732b6ae644440b577b7d4faff632152f2f618067f83c5a1d6c8eb802a360",
-  "apkUrl": "https://github.com/totoshk2202-cell/naiti-film-posters-0/releases/download/v2.9.3/KinoWave-2.9.3-ARM64.apk",
+  "versionCode": 90,
+  "versionName": "3.0.0",
+  "sizeBytes": 109046037,
+  "sha256": "dc8cdc4cdc21b1adea5d9ee31a36e019d5e9610e1a1db597dd797ec28659d883",
+  "apkUrl": "https://github.com/totoshk2202-cell/naiti-film-posters-0/releases/download/v3.0.0/KinoWave-3.0.0-ARM64.apk",
   "fallbackApkUrls": [
     "https://drive.usercontent.google.com/download?id=1EGr6kMDmO8MvwV7b73NTLqEsti2NZzL_&export=download&confirm=t"
   ]
